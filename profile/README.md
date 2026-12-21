@@ -1,8 +1,9 @@
-<p>
-  <img src="mearem.svg" width="72" height="72" alt="mearem">
-</p>
-
-# mearem
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="mearem-logo-dark.png">
+    <img src="mearem-logo.png" width="257" height="76" alt="mearem">
+  </picture>
+</h1>
 
 **Every LinkedIn, email and WhatsApp conversation, one thread per person, for the AI you already use.**
 
